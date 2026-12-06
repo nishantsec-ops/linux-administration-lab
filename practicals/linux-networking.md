@@ -2,50 +2,79 @@
 # Linux Networking | RHEL 10
 
 ## Objective
-To understand basic Linux networking commands and inspect network configuration.
 
-## Concepts
+To understand basic Linux networking concepts and inspect network configuration and connectivity in RHEL 10.
+
+## Concepts Covered
+
 - IP Address
 - MAC Address
-- Network Interface
+- Network Interfaces
 - Default Gateway
-- DNS
+- DNS Resolution
 - Network Connectivity
+- Routing Table
 
-## Commands Used
+## Commands and Explanations
 
-### 1. Display IP configuration
+### 1. Display IP Configuration
+
 ```bash
 ip addr
 ```
 
-### 2. Display network interfaces
+Displays network interfaces and their assigned IP addresses.
+
+### 2. Display Network Interfaces
+
 ```bash
 ip link
 ```
 
-### 3. Display routing table
+Displays network interfaces, their MAC addresses and interface status.
+
+### 3. Display Routing Table
+
 ```bash
 ip route
 ```
 
-### 4. Check network connectivity
+Displays routing information, including the default gateway when configured.
+
+### 4. Check Network Connectivity
+
 ```bash
 ping -c 4 8.8.8.8
 ```
 
-### 5. Check DNS resolution
+Sends four ICMP echo requests to check IP connectivity with a public IP address.
+
+### 5. Check DNS Resolution
+
 ```bash
 nslookup google.com
 ```
 
-### 6. Display hostname
+Queries DNS to resolve the domain name into its corresponding IP address.
+
+### 6. Display Hostname and System Information
+
 ```bash
 hostnamectl
 ```
 
-## Verification
-Network interfaces, IP configuration, routing information and connectivity can be inspected using the commands above.
+Displays the system hostname and other operating system information.
 
-## Result
-Documented basic Linux networking commands and network configuration checks.
+## Verification
+
+The command outputs can be reviewed to inspect:
+
+- Assigned IP addresses
+- Network interface status and MAC addresses
+- Routing information and default gateway
+- IP connectivity
+- DNS resolution
+
+## Key Learning
+
+Linux networking commands help administrators inspect network configuration, understand routing information and troubleshoot basic connectivity and DNS-related issues.
