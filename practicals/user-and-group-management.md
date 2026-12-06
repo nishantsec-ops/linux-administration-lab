@@ -25,9 +25,7 @@ The `id` command was used to verify the user's group membership.
 
 The `getent group` command was used to check group information.
 
-## Practical Evidence
 
-![User and Group Management](../screenshots/user-group-verification.png)
 
 ## Result
 User and group administration commands were practised and verified in the RHEL 10 lab environment.
