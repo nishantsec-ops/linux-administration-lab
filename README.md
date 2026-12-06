@@ -52,10 +52,7 @@ linux-administration-lab/
 └── README.md
 ```
 
-## Troubleshooting Documentation
-## Practical Documentation
-
-- 
+ 
 ## Practical Documentation
 
 - [User and Group Management](practicals/user-and-group-management.md)
