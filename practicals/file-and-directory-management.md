@@ -2,7 +2,7 @@
 # Linux File and Directory Management
 
 ## Objective
-To practise creating, viewing, copying, moving, and deleting files and directories in RHEL 9.
+To practise creating, viewing, copying, moving, and deleting files and directories in RHEL 10.
 
 ## Tasks Performed
 - Created files and directories.
