@@ -55,6 +55,9 @@ linux-administration-lab/
 ## Troubleshooting Documentation
 ## Practical Documentation
 
+- 
+## Practical Documentation
+
 - [User and Group Management](practicals/user-and-group-management.md)
 - [File Permissions and Ownership](practicals/file-permissions-and-ownership.md)
 - [File and Directory Management](practicals/file-and-directory-management.md)
@@ -66,6 +69,7 @@ linux-administration-lab/
 - [DHCP Failure](troubleshooting/dhcp-failure.md)
 - [SFTP Permission Denied](troubleshooting/sftp-permission-denied.md)
 - [Sudoers Configuration](troubleshooting/sudoers-configuration.md)
+
 - 
 ## Project Purpose
 
