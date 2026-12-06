@@ -1,41 +1,65 @@
+
 # Linux Administration Lab | RHEL 10
 
-A hands-on Linux system administration portfolio demonstrating practical work in a RHEL 10 lab environment.
+A practical Linux System Administration portfolio showcasing command-line operations, user and group management, file permissions, networking and troubleshooting documentation.
 
 ## Project Overview
 
-This repository contains documented Linux administration tasks, commands, verification outputs, and troubleshooting cases completed in a personal practice environment.
+This repository documents Linux administration tasks and troubleshooting scenarios using a RHEL 10 practice environment.
+
+It includes command references, practical explanations, verification methods and documented troubleshooting approaches.
 
 ## Environment
 
 - Operating System: Red Hat Enterprise Linux 10
-- Interface: Linux Command Line (Bash)
-- Learning Material: RH124
+- Interface: Linux Command Line
+- Learning Material: RH124 concepts
+- Project Type: Personal Practical Portfolio
 
-## Skills Demonstrated
+## Technical Skills
 
 - Linux Command Line
 - User and Group Management
 - File Permissions and Ownership
-- File and Directory Administration
-- Basic System Administration
+- File and Directory Management
+- System Information and Process Management
+- Basic Linux Networking
 - Linux Troubleshooting
 
-## Practical Work
+## Repository Structure
 
-Each practical task will include:
+```text
+linux-administration-lab/
+│
+├── practicals/
+│   ├── user-and-group-management.md
+│   ├── file-permissions-and-ownership.md
+│   ├── file-and-directory-management.md
+│   ├── system-information-and-process-management.md
+│   └── linux-networking.md
+│
+├── troubleshooting/
+│   ├── dhcp-failure.md
+│   ├── sftp-permission-denied.md
+│   └── sudoers-configuration.md
+│
+├── screenshots/
+│
+└── README.md
+```
 
-- Objective
-- Commands used
-- Actual terminal output
-- Verification
-- Screenshots where relevant
-- Troubleshooting notes
+## Troubleshooting Documentation
 
-## Purpose
+The repository includes documented investigation approaches for:
 
-This project demonstrates practical Linux administration knowledge through hands-on tasks and documented results.
+- DHCP Failure
+- SFTP Permission Denied
+- Sudoers Configuration Errors
+
+## Project Purpose
+
+The purpose of this project is to demonstrate Linux administration knowledge, command-line understanding and a structured approach to troubleshooting.
 
 ## Disclaimer
 
-This is an independent personal project. It is not an official Red Hat repository or certification.
+This is an independent personal portfolio project. It is not an official Red Hat repository or certification.
