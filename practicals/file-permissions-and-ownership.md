@@ -2,60 +2,86 @@
 # Linux File Permissions and Ownership | RHEL 10
 
 ## Objective
-To understand and manage Linux file permissions and ownership.
 
-## Concepts
+To understand Linux file permissions and ownership and learn how to manage access using chmod and chown.
 
-Linux permissions are divided into three categories:
+## Concepts Covered
+
+Linux permissions control who can access files and directories.
+
+There are three permission categories:
 
 - User (Owner)
 - Group
 - Others
 
-The three basic permissions are:
+### Basic Permissions
 
-- Read (r) = 4
-- Write (w) = 2
-- Execute (x) = 1
+| Permission | Symbol | Numeric Value |
+|---|---|---:|
+| Read | r | 4 |
+| Write | w | 2 |
+| Execute | x | 1 |
 
-## Commands Used
+## Commands and Explanations
 
-### 1. View permissions
-```bash
-ls -l
-```
+### 1. View File Permissions
 
-### 2. Change permissions
-```bash
-chmod 755 testfile.txt
-```
-
-### 3. Set read and write permissions
-```bash
-chmod 644 testfile.txt
-```
-
-### 4. Change file ownership
-```bash
-sudo chown user1 testfile.txt
-```
-
-### 5. Verify permissions
 ```bash
 ls -l testfile.txt
 ```
 
-## Understanding Permission Values
+Displays file permissions, ownership, group and other file information.
 
-| Permission | Meaning |
-|---|---|
-| 755 | Owner: rwx, Group: r-x, Others: r-x |
-| 644 | Owner: rw-, Group: r--, Others: r-- |
+### 2. Set Permissions to 755
+
+```bash
+chmod 755 testfile.txt
+```
+
+Permission breakdown:
+
+- Owner: Read, Write, Execute (7)
+- Group: Read, Execute (5)
+- Others: Read, Execute (5)
+
+### 3. Set Permissions to 644
+
+```bash
+chmod 644 testfile.txt
+```
+
+Permission breakdown:
+
+- Owner: Read, Write (6)
+- Group: Read (4)
+- Others: Read (4)
+
+### 4. Change File Ownership
+
+```bash
+sudo chown user1 testfile.txt
+```
+
+Changes the file owner to `user1`.
+
+### 5. Verify Permissions and Ownership
+
+```bash
+ls -l testfile.txt
+```
+
+Displays the updated permissions and ownership.
+
+## Understanding chmod and chown
+
+- chmod: Changes file or directory permissions.
+- chown: Changes file or directory ownership.
 
 ## Verification
 
-The `ls -l` command displays file permissions and ownership.
+Use `ls -l` to inspect the file permissions and ownership after making changes.
 
-## Result
+## Key Learning
 
-Practised Linux file permission management using chmod and ownership management using chown.
+Understanding Linux permissions and ownership helps administrators control access to files and directories.
