@@ -1,27 +1,61 @@
 
-# Linux File Permissions and Ownership
+# Linux File Permissions and Ownership | RHEL 10
 
 ## Objective
-To understand and practise Linux file permissions and ownership management in RHEL 9.
+To understand and manage Linux file permissions and ownership.
 
-## Tasks Performed
-- Checked file permissions.
-- Modified file permissions using chmod.
-- Changed file ownership using chown.
-- Verified permission and ownership changes.
+## Concepts
+
+Linux permissions are divided into three categories:
+
+- User (Owner)
+- Group
+- Others
+
+The three basic permissions are:
+
+- Read (r) = 4
+- Write (w) = 2
+- Execute (x) = 1
 
 ## Commands Used
 
+### 1. View permissions
 ```bash
 ls -l
-chmod 755 filename
-chmod 644 filename
-sudo chown user1 filename
-ls -l filename
 ```
 
+### 2. Change permissions
+```bash
+chmod 755 testfile.txt
+```
+
+### 3. Set read and write permissions
+```bash
+chmod 644 testfile.txt
+```
+
+### 4. Change file ownership
+```bash
+sudo chown user1 testfile.txt
+```
+
+### 5. Verify permissions
+```bash
+ls -l testfile.txt
+```
+
+## Understanding Permission Values
+
+| Permission | Meaning |
+|---|---|
+| 755 | Owner: rwx, Group: r-x, Others: r-x |
+| 644 | Owner: rw-, Group: r--, Others: r-- |
+
 ## Verification
-Used `ls -l` to verify the file permissions and ownership.
+
+The `ls -l` command displays file permissions and ownership.
 
 ## Result
-Practised managing file permissions and ownership using chmod and chown.
+
+Practised Linux file permission management using chmod and ownership management using chown.
