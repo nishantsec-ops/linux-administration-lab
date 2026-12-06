@@ -32,6 +32,7 @@ It includes command references, practical explanations, verification methods and
 linux-administration-lab/
 │
 ├── practicals/
+│   ├── README.md
 │   ├── user-and-group-management.md
 │   ├── file-permissions-and-ownership.md
 │   ├── file-and-directory-management.md
@@ -39,23 +40,33 @@ linux-administration-lab/
 │   └── linux-networking.md
 │
 ├── troubleshooting/
+│   ├── README.md
 │   ├── dhcp-failure.md
 │   ├── sftp-permission-denied.md
 │   └── sudoers-configuration.md
 │
 ├── screenshots/
+│   ├── README.md
+│   └── image.png
 │
 └── README.md
 ```
 
 ## Troubleshooting Documentation
+## Practical Documentation
 
-The repository includes documented investigation approaches for:
+- [User and Group Management](practicals/user-and-group-management.md)
+- [File Permissions and Ownership](practicals/file-permissions-and-ownership.md)
+- [File and Directory Management](practicals/file-and-directory-management.md)
+- [System Information and Process Management](practicals/system-information-and-process-management.md)
+- [Linux Networking](practicals/linux-networking.md)
 
-- DHCP Failure
-- SFTP Permission Denied
-- Sudoers Configuration Errors
+## Troubleshooting Cases
 
+- [DHCP Failure](troubleshooting/dhcp-failure.md)
+- [SFTP Permission Denied](troubleshooting/sftp-permission-denied.md)
+- [Sudoers Configuration](troubleshooting/sudoers-configuration.md)
+- 
 ## Project Purpose
 
 The purpose of this project is to demonstrate Linux administration knowledge, command-line understanding and a structured approach to troubleshooting.
